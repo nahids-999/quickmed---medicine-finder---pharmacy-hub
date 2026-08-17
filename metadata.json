@@ -1,0 +1,6 @@
+{
+  "name": "QuickMed - Medicine Finder & Pharmacy Hub",
+  "description": "Modern medicine availability finder, nearby pharmacy locator, prescription ordering, and medicine reminders with pharmacy inventory management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
